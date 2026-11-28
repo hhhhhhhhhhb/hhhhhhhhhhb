@@ -15,11 +15,11 @@ I’m Hyobeom, a Cloud & DevOps Engineer focused on infrastructure automation an
 ## Certifications
 
 <p>
-  <img src="assets/certs/aws-saa-professional.png" height="88" alt="AWS Certified Solutions Architect – Professional" title="AWS Certified Solutions Architect – Professional" />
-  <img src="assets/certs/azure-administrator-associate.png" height="88" alt="Microsoft Certified: Azure Administrator Associate" title="Microsoft Certified: Azure Administrator Associate" />
-  <img src="assets/certs/naver-cloud-professional.png" height="88" alt="NAVER Cloud Platform Certified Professional" title="NAVER Cloud Platform Certified Professional" />
-  <img src="assets/certs/oracle-certified-associate.png" height="88" alt="Oracle Certified Associate" title="Oracle Certified Associate" />
-  <img src="assets/certs/datadog-dpn-specialist.png" height="88" alt="Datadog Certified – DPN Technical Specialist" title="Datadog Certified – DPN Technical Specialist" />
+  <img src="assets/profile/certs/aws-saa-professional.svg" height="104" alt="AWS Certified Solutions Architect – Professional" title="AWS Certified Solutions Architect – Professional" />
+  <img src="assets/profile/certs/azure-administrator-associate.svg" height="104" alt="Microsoft Certified: Azure Administrator Associate" title="Microsoft Certified: Azure Administrator Associate" />
+  <img src="assets/profile/certs/naver-cloud-professional.svg" height="104" alt="NAVER Cloud Platform Certified Professional" title="NAVER Cloud Platform Certified Professional" />
+  <img src="assets/profile/certs/oracle-certified-associate.svg" height="104" alt="Oracle Certified Associate" title="Oracle Certified Associate" />
+  <img src="assets/profile/certs/datadog-dpn-specialist.svg" height="104" alt="Datadog Certified – DPN Technical Specialist" title="Datadog Certified – DPN Technical Specialist" />
 </p>
 
 - AWS Certified Solutions Architect – Professional
