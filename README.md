@@ -46,7 +46,6 @@ My work spans **AWS infrastructure**, **cloud migrations**, **service reliabilit
   <a href="https://www.docker.com"><img alt="Docker" src="https://img.shields.io/badge/Docker-18232E?style=for-the-badge&logo=docker&logoColor=white" /></a>
   <a href="https://kubernetes.io"><img alt="Kubernetes" src="https://img.shields.io/badge/Kubernetes-18232E?style=for-the-badge&logo=kubernetes&logoColor=white" /></a>
   <a href="https://github.com/features/actions"><img alt="GitHub Actions" src="https://img.shields.io/badge/GitHub_Actions-18232E?style=for-the-badge&logo=githubactions&logoColor=white" /></a>
-  <a href="https://aws.amazon.com/ecs/"><img alt="Amazon ECS" src="https://custom-icon-badges.demolab.com/badge/Amazon_ECS-18232E?style=for-the-badge&logo=aws&logoColor=white" /></a>
 </p>
 
 ### Observability
