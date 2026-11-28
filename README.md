@@ -1,12 +1,12 @@
 <picture>
-  <source media="(prefers-reduced-motion: reduce) and (prefers-color-scheme: dark) and (max-width: 600px)" srcset="assets/profile/architecture-mobile-dark-still.svg" />
-  <source media="(prefers-reduced-motion: reduce) and (max-width: 600px)" srcset="assets/profile/architecture-mobile-light-still.svg" />
-  <source media="(prefers-reduced-motion: reduce) and (prefers-color-scheme: dark)" srcset="assets/profile/architecture-dark-still.svg" />
-  <source media="(prefers-reduced-motion: reduce)" srcset="assets/profile/architecture-light-still.svg" />
-  <source media="(prefers-color-scheme: dark) and (max-width: 600px)" srcset="assets/profile/architecture-mobile-dark.svg" />
-  <source media="(max-width: 600px)" srcset="assets/profile/architecture-mobile-light.svg" />
-  <source media="(prefers-color-scheme: dark)" srcset="assets/profile/architecture-dark.svg" />
-  <img src="assets/profile/architecture-light.svg" width="1016" alt="Hyobeom — Cloud & DevOps Engineer. GitHub → GitHub Actions and Docker → Kubernetes. Infrastructure: Terraform and Ansible. Cloud: AWS, Azure, GCP, NHN Cloud, NCloud, Alibaba Cloud. Observability: CloudWatch, VictoriaMetrics, PromQL, Datadog, Zabbix, WhaTap. Collaboration: Slack, Notion, Figma, Google Workspace." />
+  <source media="(prefers-reduced-motion: reduce) and (prefers-color-scheme: dark) and (max-width: 600px)" srcset="assets/profile/infrastructure-mobile-dark-still.svg" />
+  <source media="(prefers-reduced-motion: reduce) and (max-width: 600px)" srcset="assets/profile/infrastructure-mobile-light-still.svg" />
+  <source media="(prefers-reduced-motion: reduce) and (prefers-color-scheme: dark)" srcset="assets/profile/infrastructure-dark-still.svg" />
+  <source media="(prefers-reduced-motion: reduce)" srcset="assets/profile/infrastructure-light-still.svg" />
+  <source media="(prefers-color-scheme: dark) and (max-width: 600px)" srcset="assets/profile/infrastructure-mobile-dark.svg" />
+  <source media="(max-width: 600px)" srcset="assets/profile/infrastructure-mobile-light.svg" />
+  <source media="(prefers-color-scheme: dark)" srcset="assets/profile/infrastructure-dark.svg" />
+  <img src="assets/profile/infrastructure-light.svg" width="1016" alt="Hyobeom — Cloud & DevOps Engineer. GitHub → GitHub Actions and Docker → Kubernetes. Infrastructure: Terraform and Ansible. Cloud: AWS, Azure, GCP, NHN Cloud, NCloud, Alibaba Cloud. Observability: CloudWatch, VictoriaMetrics, PromQL, Datadog, Zabbix, WhaTap. Collaboration: Slack, Notion, Figma, Google Workspace." />
 </picture>
 
 I’m Hyobeom, a Cloud & DevOps Engineer focused on infrastructure automation and reliable operations. I build cloud environments, automate delivery, and create tools that make day-to-day operations easier.
