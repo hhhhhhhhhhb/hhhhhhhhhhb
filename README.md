@@ -36,8 +36,6 @@
   <a href="https://kubernetes.io"><img src="https://img.shields.io/badge/Kubernetes-326CE5?style=for-the-badge&logo=kubernetes&logoColor=white" /></a>
   <a href="https://github.com/features/actions"><img alt="GitHub Actions" src="https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white" /></a>
   <a href="https://aws.amazon.com/ecs/"><img alt="Amazon ECS" src="https://custom-icon-badges.demolab.com/badge/Amazon_ECS-FF9900?style=for-the-badge&logo=aws&logoColor=white" /></a>
-  <a href="https://aws.amazon.com/fargate/"><img alt="AWS Fargate" src="https://custom-icon-badges.demolab.com/badge/AWS_Fargate-FF9900?style=for-the-badge&logo=aws&logoColor=white" /></a>
-  <a href="https://aws.amazon.com/ecr/"><img alt="Amazon ECR" src="https://custom-icon-badges.demolab.com/badge/Amazon_ECR-FF9900?style=for-the-badge&logo=aws&logoColor=white" /></a>
 </p>
 
 ### Observability
@@ -49,27 +47,6 @@
   <a href="https://www.zabbix.com"><img src="https://img.shields.io/badge/Zabbix-D40000?style=for-the-badge&logo=data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI+PHBhdGggZmlsbD0id2hpdGUiIGQ9Ik00LjQgMy41aDE1LjJ2Mi4zTDcuMyAxOC4xaDEyLjV2Mi40SDQuMXYtMi4zTDE2LjIgNS45SDQuNHoiLz48L3N2Zz4K&logoColor=white" /></a>
   <a href="https://www.whatap.io"><img src="https://img.shields.io/badge/WhaTap-2B4A6F?style=for-the-badge&logo=data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyMCAxNyI+PHJlY3QgeD0iMCIgeT0iMTEuNSIgd2lkdGg9IjIuNSIgaGVpZ2h0PSI1LjUiIGZpbGw9IiNGMjUwMjIiLz48cmVjdCB4PSI0LjUiIHk9IjYiIHdpZHRoPSIyLjUiIGhlaWdodD0iMTEiIGZpbGw9IiNGRkI5MDIiLz48cmVjdCB4PSI5IiB5PSIwLjUiIHdpZHRoPSIyLjUiIGhlaWdodD0iMTYuNSIgZmlsbD0iIzgwQkEwMSIvPjxwYXRoIGQ9Ik0xMy41IDAuNWg2djIuNWgtMy41djE0aC0yLjV6IiBmaWxsPSIjMTlBMEU1Ii8+PC9zdmc+Cg==&logoColor=white" /></a>
 </p>
-
-### Programming & Automation
-<p>
-  <a href="https://www.python.org/"><img alt="Python" src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" /></a>
-  <a href="https://www.gnu.org/software/bash/"><img alt="Bash" src="https://img.shields.io/badge/Bash-4EAA25?style=for-the-badge&logo=gnubash&logoColor=white" /></a>
-  <a href="https://www.typescriptlang.org/"><img alt="TypeScript" src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" /></a>
-  <a href="https://nodejs.org/"><img alt="Node.js" src="https://img.shields.io/badge/Node.js-5FA04E?style=for-the-badge&logo=nodedotjs&logoColor=white" /></a>
-  <a href="https://go.dev/"><img alt="Go" src="https://img.shields.io/badge/Go-00ADD8?style=for-the-badge&logo=go&logoColor=white" /></a>
-</p>
-
-### Databases & Caching
-<p>
-  <a href="https://www.postgresql.org/"><img alt="PostgreSQL" src="https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white" /></a>
-  <a href="https://aws.amazon.com/rds/"><img alt="Amazon RDS" src="https://custom-icon-badges.demolab.com/badge/Amazon_RDS-527FFF?style=for-the-badge&logo=aws&logoColor=white" /></a>
-  <a href="https://aws.amazon.com/rds/aurora/"><img alt="Amazon Aurora" src="https://custom-icon-badges.demolab.com/badge/Amazon_Aurora-527FFF?style=for-the-badge&logo=aws&logoColor=white" /></a>
-  <a href="https://valkey.io/"><img alt="Valkey" src="https://img.shields.io/badge/Valkey-176D9C?style=for-the-badge&logo=valkey&logoColor=white" /></a>
-</p>
-
-### Security & Access
-
-AWS IAM · OIDC federation · Systems Manager (SSM) · KMS · Secrets Manager
 
 ### Collaboration
 <p>
