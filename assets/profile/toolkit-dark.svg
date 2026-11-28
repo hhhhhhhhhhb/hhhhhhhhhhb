@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="474" viewBox="0 0 1200 474" role="img" aria-labelledby="title desc">
+<title id="title">The toolkit / Cloud, delivery, and observability</title><desc id="desc">Cloud: AWS, Azure, GCP, NHN Cloud, NCloud, Alibaba Cloud. Infrastructure and delivery: Terraform, Ansible, Docker, Kubernetes, GitHub Actions. Observability: CloudWatch, VictoriaMetrics, PromQL, Datadog, Zabbix, WhaTap.</desc>
+<defs>
+<linearGradient id="lid" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#E4DAFF"/><stop offset="1" stop-color="#A58AE6"/></linearGradient>
+<linearGradient id="face" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#615677"/><stop offset="1" stop-color="#37313F"/></linearGradient>
+<radialGradient id="aura"><stop stop-color="#9B79E7" stop-opacity=".18"/><stop offset="1" stop-color="#9B79E7" stop-opacity="0"/></radialGradient>
+<pattern id="dots" width="26" height="26" patternUnits="userSpaceOnUse"><circle cx="1" cy="1" r="1" fill="#9E91B5" opacity=".35"/></pattern>
+</defs>
+<style>@media (prefers-reduced-motion: reduce) { .packet { display: none; } }</style>
+<g font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Arial, sans-serif">
+<text x="2" y="32" fill="#F5F2EB" font-size="21" font-weight="700" letter-spacing="2">THE TOOLKIT</text>
+<text x="1196" y="30" fill="#B3B1BC" font-size="12" font-weight="400" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" text-anchor="end">TOOLS I WORK WITH</text>
+<rect x="1" y="60" width="1198" height="162" rx="18" fill="#1A1B21" stroke="#36363F" />
+<text x="28" y="105" fill="#FFAD77" font-size="14" font-weight="400" font-family="ui-monospace, SFMono-Regular, Consolas, monospace">01</text>
+<text x="66" y="105" fill="#F5F2EB" font-size="25" font-weight="650" letter-spacing="-0.6">Cloud platforms</text>
+<text x="28" y="138" fill="#B3B1BC" font-size="17" font-weight="400">AWS at the core. Experience across clouds.</text>
+<circle cx="28" cy="182" r="3" fill="#C7B8FF" stroke="none" />
+<text x="42" y="188" fill="#F5F2EB" font-size="21" font-weight="550">AWS</text>
+<circle cx="185" cy="182" r="3" fill="#C7B8FF" stroke="none" />
+<text x="199" y="188" fill="#F5F2EB" font-size="21" font-weight="550">Azure</text>
+<circle cx="346" cy="182" r="3" fill="#C7B8FF" stroke="none" />
+<text x="360" y="188" fill="#F5F2EB" font-size="21" font-weight="550">GCP</text>
+<circle cx="500" cy="182" r="3" fill="#C7B8FF" stroke="none" />
+<text x="514" y="188" fill="#F5F2EB" font-size="21" font-weight="550">NHN Cloud</text>
+<circle cx="724" cy="182" r="3" fill="#C7B8FF" stroke="none" />
+<text x="738" y="188" fill="#F5F2EB" font-size="21" font-weight="550">NCloud</text>
+<circle cx="922" cy="182" r="3" fill="#C7B8FF" stroke="none" />
+<text x="936" y="188" fill="#F5F2EB" font-size="21" font-weight="550">Alibaba Cloud</text>
+<rect x="1" y="240" width="588" height="233" rx="18" fill="#1A1B21" stroke="#36363F" />
+<rect x="609" y="240" width="590" height="233" rx="18" fill="#1A1B21" stroke="#36363F" />
+<text x="28" y="286" fill="#FFAD77" font-size="14" font-weight="400" font-family="ui-monospace, SFMono-Regular, Consolas, monospace">02</text>
+<text x="66" y="286" fill="#F5F2EB" font-size="25" font-weight="650" letter-spacing="-0.6">Infrastructure &amp; delivery</text>
+<text x="28" y="319" fill="#B3B1BC" font-size="17" font-weight="400">From repeatable environments to releases.</text>
+<text x="638" y="286" fill="#FFAD77" font-size="14" font-weight="400" font-family="ui-monospace, SFMono-Regular, Consolas, monospace">03</text>
+<text x="676" y="286" fill="#F5F2EB" font-size="25" font-weight="650" letter-spacing="-0.6">Observability</text>
+<text x="638" y="319" fill="#B3B1BC" font-size="17" font-weight="400">Signals that make operations visible.</text>
+<circle cx="28" cy="368" r="3" fill="#C7B8FF" stroke="none" />
+<text x="42" y="374" fill="#F5F2EB" font-size="20" font-weight="550">Terraform</text>
+<circle cx="215" cy="368" r="3" fill="#C7B8FF" stroke="none" />
+<text x="229" y="374" fill="#F5F2EB" font-size="20" font-weight="550">Ansible</text>
+<circle cx="402" cy="368" r="3" fill="#C7B8FF" stroke="none" />
+<text x="416" y="374" fill="#F5F2EB" font-size="20" font-weight="550">Docker</text>
+<circle cx="28" cy="429" r="3" fill="#C7B8FF" stroke="none" />
+<text x="42" y="435" fill="#F5F2EB" font-size="20" font-weight="550">Kubernetes</text>
+<circle cx="261" cy="429" r="3" fill="#C7B8FF" stroke="none" />
+<text x="275" y="435" fill="#F5F2EB" font-size="20" font-weight="550">GitHub Actions</text>
+<circle cx="638" cy="368" r="3" fill="#C7B8FF" stroke="none" />
+<text x="652" y="374" fill="#F5F2EB" font-size="18" font-weight="550">CloudWatch</text>
+<circle cx="878" cy="368" r="3" fill="#C7B8FF" stroke="none" />
+<text x="892" y="374" fill="#F5F2EB" font-size="18" font-weight="550">VictoriaMetrics</text>
+<circle cx="638" cy="429" r="3" fill="#C7B8FF" stroke="none" />
+<text x="652" y="435" fill="#F5F2EB" font-size="18" font-weight="550">PromQL</text>
+<circle cx="800" cy="429" r="3" fill="#C7B8FF" stroke="none" />
+<text x="814" y="435" fill="#F5F2EB" font-size="18" font-weight="550">Datadog</text>
+<circle cx="968" cy="429" r="3" fill="#C7B8FF" stroke="none" />
+<text x="982" y="435" fill="#F5F2EB" font-size="18" font-weight="550">Zabbix</text>
+<circle cx="1096" cy="429" r="3" fill="#C7B8FF" stroke="none" />
+<text x="1110" y="435" fill="#F5F2EB" font-size="18" font-weight="550">WhaTap</text>
+</g></svg>
