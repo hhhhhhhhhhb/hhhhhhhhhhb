@@ -35,7 +35,6 @@
   <a href="https://www.docker.com"><img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" /></a>
   <a href="https://kubernetes.io"><img src="https://img.shields.io/badge/Kubernetes-326CE5?style=for-the-badge&logo=kubernetes&logoColor=white" /></a>
   <a href="https://github.com/features/actions"><img alt="GitHub Actions" src="https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white" /></a>
-  <a href="https://aws.amazon.com/ecs/"><img alt="Amazon ECS" src="https://custom-icon-badges.demolab.com/badge/Amazon_ECS-FF9900?style=for-the-badge&logo=aws&logoColor=white" /></a>
 </p>
 
 ### Observability
