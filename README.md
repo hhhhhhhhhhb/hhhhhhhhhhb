@@ -23,6 +23,7 @@
   <a href="https://cloud.google.com"><img src="https://img.shields.io/badge/GCP-4285F4?style=for-the-badge&logo=googlecloud&logoColor=white" /></a>
   <a href="https://www.nhncloud.com"><img src="https://custom-icon-badges.demolab.com/badge/NHN_Cloud-2B5CDE?style=for-the-badge&logo=nhncloud&logoColor=white" /></a>
   <a href="https://www.ncloud.com"><img src="https://img.shields.io/badge/NCloud-03C75A?style=for-the-badge&logo=naver&logoColor=white" /></a>
+  <a href="https://www.alibabacloud.com"><img src="https://img.shields.io/badge/Alibaba_Cloud-FF6A00?style=for-the-badge&logo=alibabacloud&logoColor=white" /></a>
 </p>
 
 ### Infrastructure & DevOps
