@@ -14,16 +14,27 @@ I’m Hyobeom, a Cloud & DevOps Engineer focused on infrastructure automation an
 
 ## Certifications
 
-<p>
-  <img src="assets/profile/certs/aws-saa-professional.svg" height="104" alt="AWS Certified Solutions Architect – Professional" title="AWS Certified Solutions Architect – Professional" />
-  <img src="assets/profile/certs/azure-administrator-associate.svg" height="104" alt="Microsoft Certified: Azure Administrator Associate" title="Microsoft Certified: Azure Administrator Associate" />
-  <img src="assets/profile/certs/naver-cloud-professional.svg" height="104" alt="NAVER Cloud Platform Certified Professional" title="NAVER Cloud Platform Certified Professional" />
-  <img src="assets/profile/certs/oracle-certified-associate.svg" height="104" alt="Oracle Certified Associate" title="Oracle Certified Associate" />
-  <img src="assets/profile/certs/datadog-dpn-specialist.svg" height="104" alt="Datadog Certified – DPN Technical Specialist" title="Datadog Certified – DPN Technical Specialist" />
-</p>
-
-- AWS Certified Solutions Architect – Professional
-- Microsoft Certified: Azure Administrator Associate
-- NAVER Cloud Platform Certified Professional
-- Oracle Certified Associate
-- Datadog Certified – DPN Technical Specialist
+<table>
+  <tr>
+    <td align="center" valign="top" width="20%">
+      <img src="assets/profile/certs/aws-saa-professional.svg" width="104" height="104" alt="AWS Certified Solutions Architect – Professional" /><br>
+      <sub><b>AWS Certified</b><br>Solutions Architect – Professional</sub>
+    </td>
+    <td align="center" valign="top" width="20%">
+      <img src="assets/profile/certs/azure-administrator-associate.svg" width="104" height="104" alt="Microsoft Certified: Azure Administrator Associate" /><br>
+      <sub><b>Microsoft Certified</b><br>Azure Administrator Associate</sub>
+    </td>
+    <td align="center" valign="top" width="20%">
+      <img src="assets/profile/certs/naver-cloud-professional.svg" width="104" height="104" alt="NAVER Cloud Platform Certified Professional" /><br>
+      <sub><b>NAVER Cloud Platform</b><br>Certified Professional</sub>
+    </td>
+    <td align="center" valign="top" width="20%">
+      <img src="assets/profile/certs/oracle-certified-associate.svg" width="104" height="104" alt="Oracle Certified Associate" /><br>
+      <sub><b>Oracle</b><br>Certified Associate</sub>
+    </td>
+    <td align="center" valign="top" width="20%">
+      <img src="assets/profile/certs/datadog-dpn-specialist.svg" width="104" height="104" alt="Datadog Certified – DPN Technical Specialist" /><br>
+      <sub><b>Datadog Certified</b><br>DPN Technical Specialist</sub>
+    </td>
+  </tr>
+</table>
